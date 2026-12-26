@@ -1,0 +1,7 @@
+{
+  "name": "Backtrack",
+  "slug": "backtrack",
+  "version": "1.0",
+  "built": "2026-12-22 18:24 UTC",
+  "notes": "New look for the popups: delete, save trim and each recording's menu are now hexagon popups, with maroon for Delete and Replace. Pointed skip strips and trim bar, a launch screen, and Greek key borders in More. Also: Microphone setting; in the editor a large trim bar, Nothing just listen, Reset, Cancel, a Step setting and 15 and 30 second skips. With VoiceOver, try Delete and Save trim and check where focus lands."
+}
