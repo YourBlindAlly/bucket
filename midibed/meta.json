@@ -1,0 +1,8 @@
+{
+  "name": "MidiBed",
+  "slug": "midibed",
+  "version": "1.0.0",
+  "build": "39",
+  "built": "2026-12-31 23:16 UTC",
+  "notes": "Filter movement now works on plugins. It turns the plugin's own cutoff and resonance. If the plugin has none, it turns a filter effect on that part, and if there is none it uses a filter of MidiBed's own. There is nothing new to set: the plugin's status line says which one is being turned. Filter hold and the low pass filter presets work on plugins too.\nLumbeat drummers go into Sound Module by themselves when they load on Drums. There is a switch for it, and Jam, Intensity and Pattern are hidden while it is on.\nVoiceOver stays where you are. When you close a section it stays on that heading, a"
+}

@@ -1,0 +1,7 @@
+{
+  "name": "MidiDitty",
+  "slug": "mididitty",
+  "version": "0.4.0",
+  "built": "2026-12-29 07:53 UTC",
+  "notes": "Quicker flicks. Track name: Mute and Solo now come first in its actions, and MidiDitty says which one you did. Song settings button: actions for Tap tempo, 5 faster, 5 slower, and the click. Clip: actions to Play from here and to Repeat. Plugin sound, in a track's settings: flick up or down to change the preset. Record: flick up or down to change the count in. Position: actions to go forward or back 4 bars. Songs: the action Go back to an earlier copy opens how a song was before, as a new song. Still new from 0.3: real values for a plugin's controls, effects on a track, tap tempo, L repeats a "
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Tune2Me",
+  "slug": "tune2me",
+  "version": "1.0.0",
+  "build": "62",
+  "built": "2026-12-23 16:38 UTC",
+  "notes": "Settings > Input now lists each of the phone\u2019s own mics (bottom, front, back), with a directional choice where the phone has one. Automatic is the same as before. In a noisy room, try the back mic with the phone on the instrument, or the bottom mic pointed at it."
+}
